@@ -1,0 +1,63 @@
+.Login-container{    
+    border-radius: 10px;
+    background-color: aliceblue;
+    padding: 50px;
+    width: 30%;
+}
+body{
+    background-color: salmon;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.heading{
+    justify-self: center;
+    font-size: 30px;
+
+}
+.email-label{
+    display: block;
+    margin: 10px;
+}
+input{
+    padding: 5px;
+    margin: 10px;
+    border-radius: 10px;
+}
+#pass{
+    display: block;
+}
+.pass{
+    display: block;
+}
+.remember{
+   
+}
+.Forgot{
+    display: block;
+}
+.Don{
+    display: inline;
+    
+}
+.remember{
+    margin-right: 10px;
+}
+.Login{
+    display: block;
+    width: 100%;
+    justify-self: center;
+    background-color: aquamarine;
+    border-radius: 10px;
+    padding: 7px;
+    font-size: 15px;
+    border: none;
+    cursor: pointer;
+    margin: 20px;
+    
+}
+.one-line{
+    display: flex;
+    
+    align-items: center;
+}
